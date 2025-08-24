@@ -64,9 +64,34 @@ If you discover a security vulnerability within Laravel, please send an e-mail t
 ## License
 
 The Laravel framework is open-sourced software licensed under the [MIT license](https://opensource.org/licenses/MIT).
-for ubuntu
-git clone from public github repository
-required php version -8.2
-mysql installed compulsory
-composer install
-cp env.example .env
+Features
+- Authentication using Laravel Breeze & Sanctum
+roles `super_admin`, `admin`, `member`
+
+super admin - Can invite Admins to new companies
+  - Can view all short URLs from all companies
+admin
+  - Can invite Admins and Members in their own company
+  - Can create and view short URLs within their company
+
+
+- member  - Can create and view only their own short URLs
+
+ short url - Publicly resolvable and redirect to the original URL
+
+Requirements
+- PHP 8.1 or above
+- Composer
+- MySQL
+- Node.js & npm
+Installation & Setup
+
+clone repository
+   ```bash
+   git clone https://github.com/your-username/url-shortener.git
+   cd url-shortener
+   composer install
+   breeze install
+   run migration
+
+    
